@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://floorsandmoreatl.com/sitemap.xml
